@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:36:56.250Z",
+ "updatedAt": "2026-12-02T06:23:39.066Z",
  "items": [
   {
    "id": "6713428439",
@@ -10,8 +10,21 @@
     "documentation"
    ],
    "created": "2026-12-01T05:40:54Z",
-   "updated": "2026-12-01T05:57:10Z",
+   "updated": "2026-12-01T18:36:14Z",
    "comments": 0
+  },
+  {
+   "id": "1673553202",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "Align columns in CREATE TABLE statement",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/4783",
+   "labels": [
+    "enhancement",
+    "documentation"
+   ],
+   "created": "2023-04-18T17:25:55Z",
+   "updated": "2026-12-01T15:27:32Z",
+   "comments": 2
   },
   {
    "id": "1028100085",
@@ -28,22 +41,6 @@
    "comments": 3
   },
   {
-   "id": "2110363817",
-   "repo": "metabase/metabase",
-   "title": "Exporting files with spaces on Windows machines will break the export",
-   "url": "https://github.com/metabase/metabase/issues/38319",
-   "labels": [
-    "Type:Bug",
-    "Priority:P3",
-    ".Backend",
-    "Operation/Serialization",
-    "good first issue"
-   ],
-   "created": "2024-01-31T15:26:53Z",
-   "updated": "2026-11-27T19:03:24Z",
-   "comments": 0
-  },
-  {
    "id": "4647694223",
    "repo": "sveltejs/kit",
    "title": "query: Normalize cache key using schema to prevent stale reads from extra input properties",
@@ -54,6 +51,18 @@
    "created": "2026-06-12T08:35:10Z",
    "updated": "2026-11-23T23:46:23Z",
    "comments": 1
+  },
+  {
+   "id": "3799901065",
+   "repo": "sveltejs/kit",
+   "title": "Docs: Add Apache/Nginx examples for SSG sites (adapter-static)",
+   "url": "https://github.com/sveltejs/kit/issues/15150",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-01-10T15:23:30Z",
+   "updated": "2026-11-23T23:46:12Z",
+   "comments": 5
   },
   {
    "id": "1509783085",
@@ -98,6 +107,22 @@
    "comments": 2
   },
   {
+   "id": "5709524730",
+   "repo": "metabase/metabase",
+   "title": "Redundant scrollbar shows when scrolling a container that contains tooltips",
+   "url": "https://github.com/metabase/metabase/issues/83643",
+   "labels": [
+    "Type:Bug",
+    "Priority:P3",
+    ".Frontend",
+    ".Needs Triage",
+    "good first issue"
+   ],
+   "created": "2026-10-05T09:22:29Z",
+   "updated": "2026-10-22T13:02:50Z",
+   "comments": 2
+  },
+  {
    "id": "404741645",
    "repo": "dbeaver/dbeaver",
    "title": "Firebird SQL async \"Event\"",
@@ -128,18 +153,6 @@
    "created": "2026-10-12T19:50:53Z",
    "updated": "2026-10-18T15:46:45Z",
    "comments": 1
-  },
-  {
-   "id": "5654909485",
-   "repo": "sveltejs/kit",
-   "title": "docs: make Svelte examples compatible with strict Twoslash checking",
-   "url": "https://github.com/sveltejs/kit/issues/17280",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-10-01T00:30:39Z",
-   "updated": "2026-10-01T00:54:08Z",
-   "comments": 0
   },
   {
    "id": "5490627263",
@@ -177,19 +190,6 @@
    "created": "2020-02-17T21:00:20Z",
    "updated": "2026-08-21T16:03:41Z",
    "comments": 4
-  },
-  {
-   "id": "1673553202",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "Align columns in CREATE TABLE statement",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/4783",
-   "labels": [
-    "enhancement",
-    "documentation"
-   ],
-   "created": "2023-04-18T17:25:55Z",
-   "updated": "2026-06-15T18:22:19Z",
-   "comments": 2
   },
   {
    "id": "3518587410",
