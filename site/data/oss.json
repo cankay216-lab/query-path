@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-02T06:23:39.066Z",
+ "updatedAt": "2026-12-03T06:40:50.879Z",
  "items": [
+  {
+   "id": "6740336749",
+   "repo": "sveltejs/kit",
+   "title": "docs: explain where to set environment variables on Cloudflare Workers",
+   "url": "https://github.com/sveltejs/kit/issues/17916",
+   "labels": [
+    "documentation",
+    "pkg:adapter-cloudflare"
+   ],
+   "created": "2026-12-02T08:25:28Z",
+   "updated": "2026-12-02T16:25:49Z",
+   "comments": 5
+  },
   {
    "id": "6713428439",
    "repo": "sqlfluff/sqlfluff",
@@ -51,18 +64,6 @@
    "created": "2026-06-12T08:35:10Z",
    "updated": "2026-11-23T23:46:23Z",
    "comments": 1
-  },
-  {
-   "id": "3799901065",
-   "repo": "sveltejs/kit",
-   "title": "Docs: Add Apache/Nginx examples for SSG sites (adapter-static)",
-   "url": "https://github.com/sveltejs/kit/issues/15150",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-01-10T15:23:30Z",
-   "updated": "2026-11-23T23:46:12Z",
-   "comments": 5
   },
   {
    "id": "1509783085",
