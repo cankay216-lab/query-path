@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T06:40:50.879Z",
+ "updatedAt": "2026-12-04T05:30:05.334Z",
  "items": [
   {
    "id": "6740336749",
@@ -124,22 +124,6 @@
    "comments": 2
   },
   {
-   "id": "404741645",
-   "repo": "dbeaver/dbeaver",
-   "title": "Firebird SQL async \"Event\"",
-   "url": "https://github.com/dbeaver/dbeaver/issues/5153",
-   "labels": [
-    "x:firebird",
-    "help wanted",
-    "xf:sql",
-    "wait for response",
-    "external"
-   ],
-   "created": "2019-01-30T12:10:21Z",
-   "updated": "2026-10-19T11:01:26Z",
-   "comments": 3
-  },
-  {
    "id": "5819566507",
    "repo": "metabase/metabase",
    "title": "Table editing: Description cell editor grows its row and renders behind the rows below",
@@ -178,6 +162,21 @@
    "created": "2026-09-17T17:15:28Z",
    "updated": "2026-09-17T17:15:28Z",
    "comments": 0
+  },
+  {
+   "id": "463632372",
+   "repo": "dbeaver/dbeaver",
+   "title": "Command line to Export ER Diagrams ",
+   "url": "https://github.com/dbeaver/dbeaver/issues/6215",
+   "labels": [
+    "help wanted",
+    "xf:erd",
+    "xf:cli",
+    "wait for votes"
+   ],
+   "created": "2019-07-03T09:03:31Z",
+   "updated": "2026-08-25T03:30:15Z",
+   "comments": 7
   },
   {
    "id": "566515378",
