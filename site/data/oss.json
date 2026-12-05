@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-04T05:30:05.334Z",
+ "updatedAt": "2026-12-05T05:20:27.919Z",
  "items": [
+  {
+   "id": "6713428439",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-01T05:40:54Z",
+   "updated": "2026-12-04T17:14:39Z",
+   "comments": 0
+  },
+  {
+   "id": "6796053877",
+   "repo": "sveltejs/kit",
+   "title": "Clarify documentation about CSR and SSR being the default in `glossary.md`",
+   "url": "https://github.com/sveltejs/kit/issues/17936",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-04T16:02:13Z",
+   "updated": "2026-12-04T16:04:54Z",
+   "comments": 0
+  },
   {
    "id": "6740336749",
    "repo": "sveltejs/kit",
@@ -13,18 +37,6 @@
    "created": "2026-12-02T08:25:28Z",
    "updated": "2026-12-02T16:25:49Z",
    "comments": 5
-  },
-  {
-   "id": "6713428439",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-01T05:40:54Z",
-   "updated": "2026-12-01T18:36:14Z",
-   "comments": 0
   },
   {
    "id": "1673553202",
@@ -78,18 +90,6 @@
    "created": "2022-12-23T21:14:06Z",
    "updated": "2026-11-21T17:51:59Z",
    "comments": 1
-  },
-  {
-   "id": "6401041727",
-   "repo": "sveltejs/kit",
-   "title": "Ship the docs in the @sveltejs/kit package",
-   "url": "https://github.com/sveltejs/kit/issues/17775",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-11-15T06:52:09Z",
-   "updated": "2026-11-15T06:52:24Z",
-   "comments": 0
   },
   {
    "id": "5667052685",
