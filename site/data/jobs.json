@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T05:20:47.924Z",
+ "updatedAt": "2026-12-07T05:32:56.882Z",
  "region": "All of Poland + remote",
  "source": "justjoin.it",
  "items": [
@@ -26,6 +26,28 @@
    "lastSeen": "2026-12-05"
   },
   {
+   "id": "sii-junior-ai-ml-developer---internal-it-f-m-x--warszawa-ai",
+   "title": "Junior AI/ML Developer - Internal IT (f/m/x)",
+   "company": "Sii",
+   "city": "Warszawa",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/sii-junior-ai-ml-developer---internal-it-f-m-x--warszawa-ai",
+   "summary": "Skills: Python, Pandas, fastapi, Git, GenAI.",
+   "role_type": "Trainee",
+   "skills": [
+    "Python",
+    "Pandas",
+    "fastapi",
+    "Git",
+    "GenAI",
+    "LLM",
+    "Microsoft Azure",
+    "Docker"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "id": "bluesoft-system-analyst-warszawa-analytics-eb156ddc",
    "title": "System Analyst",
    "company": "BlueSoft",
@@ -44,7 +66,7 @@
     "REST API"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "asseco-poland-s-a--mlodszy-tester-oprogramowania-m-k-os--warszawa-testing",
@@ -87,28 +109,6 @@
    "lastSeen": "2026-12-04"
   },
   {
-   "id": "sii-junior-ai-ml-developer---internal-it-f-m-x--warszawa-ai",
-   "title": "Junior AI/ML Developer - Internal IT (f/m/x)",
-   "company": "Sii",
-   "city": "Warszawa +1",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/sii-junior-ai-ml-developer---internal-it-f-m-x--warszawa-ai",
-   "summary": "Skills: Python, Pandas, fastapi, Git, GenAI.",
-   "role_type": "Trainee",
-   "skills": [
-    "Python",
-    "Pandas",
-    "fastapi",
-    "Git",
-    "GenAI",
-    "LLM",
-    "Microsoft Azure",
-    "Docker"
-   ],
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04"
-  },
-  {
    "id": "strategicsiq-product-analyst---data-risk-and-ai-warszawa-analytics",
    "title": "Product Analyst - Data, Risk and AI",
    "company": "Strategicsiq",
@@ -125,29 +125,7 @@
     "Product Analysis"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "proservice-finteco-sp-z-o-o--tester-manualny-testerka-manualna-warszawa-testing",
-   "title": "Tester Manualny / Testerka Manualna",
-   "company": "ProService Finteco Sp. z o.o.",
-   "city": "Warszawa",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/proservice-finteco-sp-z-o-o--tester-manualny-testerka-manualna-warszawa-testing",
-   "summary": "Skills: testowanie manualne, Projektowanie przypadków testowych, Techniki testowania, Zarządzanie defektami, Analiza wymagań.",
-   "role_type": "Analyst",
-   "skills": [
-    "testowanie manualne",
-    "Projektowanie przypadków testowych",
-    "Techniki testowania",
-    "Zarządzanie defektami",
-    "Analiza wymagań",
-    "SQL",
-    "REST API",
-    "Testowanie integracji"
-   ],
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "bpx-s-a--junior-etl-developer---ibm-datastage-training-provided--warszawa-data",
@@ -167,6 +145,28 @@
     "Python",
     "Bash",
     "Snowflake"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "proservice-finteco-sp-z-o-o--tester-manualny-testerka-manualna-warszawa-testing",
+   "title": "Tester Manualny / Testerka Manualna",
+   "company": "ProService Finteco Sp. z o.o.",
+   "city": "Warszawa",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/proservice-finteco-sp-z-o-o--tester-manualny-testerka-manualna-warszawa-testing",
+   "summary": "Skills: testowanie manualne, Projektowanie przypadków testowych, Techniki testowania, Zarządzanie defektami, Analiza wymagań.",
+   "role_type": "Analyst",
+   "skills": [
+    "testowanie manualne",
+    "Projektowanie przypadków testowych",
+    "Techniki testowania",
+    "Zarządzanie defektami",
+    "Analiza wymagań",
+    "SQL",
+    "REST API",
+    "Testowanie integracji"
    ],
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-06"
@@ -207,7 +207,7 @@
     "Power BI"
    ],
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "arla-entry-it-performance-management-specialist-gdansk-support",
@@ -224,6 +224,27 @@
    ],
    "firstSeen": "2026-11-28",
    "lastSeen": "2026-12-03"
+  },
+  {
+   "id": "ness-solution-developer-baz-danych-oracle-apex-pl-sql--warszawa-data",
+   "title": "Developer Baz Danych Oracle (APEX / PL/SQL)",
+   "company": "Ness Solution",
+   "city": "Warszawa",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/ness-solution-developer-baz-danych-oracle-apex-pl-sql--warszawa-data",
+   "summary": "Skills: oracle database, PL/SQL, SQL, Architektura baz danych, Jira.",
+   "role_type": "Database developer",
+   "skills": [
+    "oracle database",
+    "PL/SQL",
+    "SQL",
+    "Architektura baz danych",
+    "Jira",
+    "Confluence",
+    "Oracle APEX"
+   ],
+   "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "vertex-recruitments-trainee-data-engineer-warszawa-data-d2c83743",
@@ -245,28 +266,7 @@
     "Airflow"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "ness-solution-developer-baz-danych-oracle-apex-pl-sql--warszawa-data",
-   "title": "Developer Baz Danych Oracle (APEX / PL/SQL)",
-   "company": "Ness Solution",
-   "city": "Warszawa",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/ness-solution-developer-baz-danych-oracle-apex-pl-sql--warszawa-data",
-   "summary": "Skills: oracle database, PL/SQL, SQL, Architektura baz danych, Jira.",
-   "role_type": "Database developer",
-   "skills": [
-    "oracle database",
-    "PL/SQL",
-    "SQL",
-    "Architektura baz danych",
-    "Jira",
-    "Confluence",
-    "Oracle APEX"
-   ],
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "parleto-mlodszy-administrator-mlodsza-administratorka-systemow-linux--gdansk-adm",
@@ -304,7 +304,7 @@
     "Python"
    ],
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "ideamotive-junior-analityk-przetwarzania-danych-m-k--wroclaw-analytics-56097268",
@@ -322,7 +322,7 @@
     "Oracle SQL"
    ],
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "in4ge-sp-z-o-o--administrator-ka-systemow-bankowych-wroclaw-admin",
@@ -347,28 +347,6 @@
    "lastSeen": "2026-12-04"
   },
   {
-   "id": "infoplus-technologies-developer-analyst-warszawa-data",
-   "title": "Developer Analyst",
-   "company": "INFOPLUS TECHNOLOGIES",
-   "city": "Warszawa",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/infoplus-technologies-developer-analyst-warszawa-data",
-   "summary": "Skills: SQL, Python, Git, Jira, Java.",
-   "role_type": "Database developer",
-   "skills": [
-    "SQL",
-    "Python",
-    "Git",
-    "Jira",
-    "Java",
-    "REST API",
-    "English",
-    "Testing"
-   ],
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-30"
-  },
-  {
    "id": "asseco-poland-s-a--mlodszy-administrator-aplikacji-m-k-os--rzeszow-admin",
    "title": "Młodszy Administrator Aplikacji (m/k/os.)",
    "company": "Asseco Poland S.A.",
@@ -383,7 +361,7 @@
     "PostgreSQL"
    ],
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "pi-limited-client-data-analyst-gdansk--gdansk-analytics-f2d2d4d7",
@@ -403,114 +381,6 @@
    "lastSeen": "2026-12-06"
   },
   {
-   "id": "accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data",
-   "title": "Wealth Platforms Junior Programmer (She/He/They)",
-   "company": "Accenture",
-   "city": "Warszawa",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data",
-   "summary": "Junior Oracle PL/SQL programming on wealth-management platforms at a large employer; good database developer start.",
-   "role_type": "Database developer",
-   "skills": [
-    "Oracle",
-    "PL/SQL",
-    "OpenShift"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "itelence-junior-data-engineer-warszawa-data",
-   "title": "Junior Data Engineer",
-   "company": "ITELENCE",
-   "city": "Warszawa",
-   "mode": "remote",
-   "url": "https://justjoin.it/job-offer/itelence-junior-data-engineer-warszawa-data",
-   "summary": "Data engineering with SQL, Python, GCP, Airflow and Spark. A stretch role.",
-   "role_type": "Data engineer",
-   "skills": [
-    "Python",
-    "Java",
-    "SQL",
-    "GCP",
-    "Apache Airflow",
-    "Apache Spark",
-    "Git"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "n-ix-junior-data-engineer-databricks--krakow-data",
-   "title": "Junior Data Engineer (Databricks)",
-   "company": "N-iX",
-   "city": "Kraków +2",
-   "mode": "remote",
-   "url": "https://justjoin.it/job-offer/n-ix-junior-data-engineer-databricks--krakow-data",
-   "summary": "Azure and Databricks data engineering with SQL, Python and Snowflake. A stretch role.",
-   "role_type": "Data engineer",
-   "skills": [
-    "Azure",
-    "Databricks",
-    "Python",
-    "Snowflake",
-    "SQL"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "b2bnetwork-junior-it-analyst---data-reporting-f-m-x--warszawa-data",
-   "title": "Junior IT Analyst – Data & Reporting (f/m/x)",
-   "company": "B2Bnetwork",
-   "city": "Warszawa +2",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/b2bnetwork-junior-it-analyst---data-reporting-f-m-x--warszawa-data",
-   "summary": "SQL-based reporting analyst role.",
-   "role_type": "Data / BI analyst",
-   "skills": [
-    "SQL"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-data-engineer-warszawa-",
-   "title": "Junior Data Engineer",
-   "company": "CLOUDFIDE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
-   "city": "Warszawa +4",
-   "mode": "remote",
-   "url": "https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-data-engineer-warszawa-data",
-   "summary": "Junior data engineer on Azure using SQL and Python. A stretch role.",
-   "role_type": "Data engineer",
-   "skills": [
-    "Python",
-    "SQL",
-    "Azure"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-power-bi-engineer-warsz",
-   "title": "Junior Power BI Engineer",
-   "company": "CLOUDFIDE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
-   "city": "Warszawa +4",
-   "mode": "remote",
-   "url": "https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-power-bi-engineer-warszawa-data",
-   "summary": "Power BI role, remote possible. Project 2 is the right preparation.",
-   "role_type": "Data / BI analyst",
-   "skills": [
-    "Power BI",
-    "Databricks",
-    "Azure",
-    "SQL",
-    "DAX"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
    "id": "hsbc-service-delivery-hsbc-2027-technology-graduate-programmes-krakow-data",
    "title": "HSBC 2027 Technology Graduate Programmes",
    "company": "HSBC Service Delivery",
@@ -523,24 +393,26 @@
     "Technology"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
-   "id": "tqlo-sp-z-o-o--junior-data-engineer-airflow-snowflake--warszawa-data-c888b623",
-   "title": "Junior Data Engineer (Airflow / Snowflake)",
-   "company": "TQLO SP. Z O.O.",
-   "city": "Warszawa",
-   "mode": "remote",
-   "url": "https://justjoin.it/job-offer/tqlo-sp-z-o-o--junior-data-engineer-airflow-snowflake--warszawa-data-c888b623",
-   "summary": "Pipelines on Snowflake and Airflow in Azure; SQL-heavy warehouse work. A stretch role.",
-   "role_type": "Data engineer",
+   "id": "terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics",
+   "title": "Młodszy Specjalista Microsoft Dynamics 365 F&O (k/m)",
+   "company": "TERG S.A.",
+   "city": "Warszawa +1",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics",
+   "summary": "Junior Dynamics 365 specialist role listing Power BI, SQL and Azure; a Microsoft stack.",
+   "role_type": "Support / SQL",
    "skills": [
-    "Snowflake",
-    "Airflow",
-    "Azure"
+    "Power BI",
+    "SQL",
+    "Microsoft Dynamics 365 F&O",
+    "Azure",
+    "Power Automate"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "arla-it-graduate-programme-2027---gdansk-gdansk-data",
@@ -556,7 +428,7 @@
     "English"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "droplabs-junior-data-analyst-krakow-data",
@@ -578,7 +450,132 @@
     "Amplitude"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data",
+   "title": "Wealth Platforms Junior Programmer (She/He/They)",
+   "company": "Accenture",
+   "city": "Warszawa",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data",
+   "summary": "Junior Oracle PL/SQL programming on wealth-management platforms at a large employer; good database developer start.",
+   "role_type": "Database developer",
+   "skills": [
+    "Oracle",
+    "PL/SQL",
+    "OpenShift"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "itelence-junior-data-engineer-warszawa-data",
+   "title": "Junior Data Engineer",
+   "company": "ITELENCE",
+   "city": "Warszawa",
+   "mode": "remote",
+   "url": "https://justjoin.it/job-offer/itelence-junior-data-engineer-warszawa-data",
+   "summary": "Data engineering with SQL, Python, GCP, Airflow and Spark. A stretch role.",
+   "role_type": "Data engineer",
+   "skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "GCP",
+    "Apache Airflow",
+    "Apache Spark",
+    "Git"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "n-ix-junior-data-engineer-databricks--krakow-data",
+   "title": "Junior Data Engineer (Databricks)",
+   "company": "N-iX",
+   "city": "Kraków +2",
+   "mode": "remote",
+   "url": "https://justjoin.it/job-offer/n-ix-junior-data-engineer-databricks--krakow-data",
+   "summary": "Azure and Databricks data engineering with SQL, Python and Snowflake. A stretch role.",
+   "role_type": "Data engineer",
+   "skills": [
+    "Azure",
+    "Databricks",
+    "Python",
+    "Snowflake",
+    "SQL"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b2bnetwork-junior-it-analyst---data-reporting-f-m-x--warszawa-data",
+   "title": "Junior IT Analyst – Data & Reporting (f/m/x)",
+   "company": "B2Bnetwork",
+   "city": "Warszawa +2",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/b2bnetwork-junior-it-analyst---data-reporting-f-m-x--warszawa-data",
+   "summary": "SQL-based reporting analyst role.",
+   "role_type": "Data / BI analyst",
+   "skills": [
+    "SQL"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-data-engineer-warszawa-",
+   "title": "Junior Data Engineer",
+   "company": "CLOUDFIDE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "city": "Warszawa +4",
+   "mode": "remote",
+   "url": "https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-data-engineer-warszawa-data",
+   "summary": "Junior data engineer on Azure using SQL and Python. A stretch role.",
+   "role_type": "Data engineer",
+   "skills": [
+    "Python",
+    "SQL",
+    "Azure"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-power-bi-engineer-warsz",
+   "title": "Junior Power BI Engineer",
+   "company": "CLOUDFIDE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "city": "Warszawa +4",
+   "mode": "remote",
+   "url": "https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-power-bi-engineer-warszawa-data",
+   "summary": "Power BI role, remote possible. Project 2 is the right preparation.",
+   "role_type": "Data / BI analyst",
+   "skills": [
+    "Power BI",
+    "Databricks",
+    "Azure",
+    "SQL",
+    "DAX"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "tqlo-sp-z-o-o--junior-data-engineer-airflow-snowflake--warszawa-data-c888b623",
+   "title": "Junior Data Engineer (Airflow / Snowflake)",
+   "company": "TQLO SP. Z O.O.",
+   "city": "Warszawa",
+   "mode": "remote",
+   "url": "https://justjoin.it/job-offer/tqlo-sp-z-o-o--junior-data-engineer-airflow-snowflake--warszawa-data-c888b623",
+   "summary": "Pipelines on Snowflake and Airflow in Azure; SQL-heavy warehouse work. A stretch role.",
+   "role_type": "Data engineer",
+   "skills": [
+    "Snowflake",
+    "Airflow",
+    "Azure"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "xyt-data-scientist-wroclaw-data",
@@ -597,7 +594,7 @@
     "Git"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "pekao-conext-analityk-biznesowy-wdrozenie-systemu-do-wykonywania-funkcji-depozyt",
@@ -615,7 +612,7 @@
     "Business Analysis"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "dcg-junior-it-analyst-warszawa-analytics",
@@ -632,7 +629,7 @@
     "Confluence"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "antykwariat-i-ksiegarnia-tezeusz-junior-business-analyst-krakow-analytics",
@@ -654,7 +651,7 @@
     "Analityczne Myślenie"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "optiveum-junior-it-analyst-warszawa-analytics-0aeebd85",
@@ -676,7 +673,7 @@
     "Temenos Transact (T24)"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "epam-systems-data-analytics-engineering-trainee-warsaw-analytics-f6d1e807",
@@ -694,7 +691,7 @@
     "Data Integration"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "act-digital-analityk-systemowy--procesy-kredytowe-wroclaw-analytics",
@@ -712,26 +709,7 @@
     "AbInitio"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics",
-   "title": "Młodszy Specjalista Microsoft Dynamics 365 F&O (k/m)",
-   "company": "TERG S.A.",
-   "city": "Warszawa +1",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics",
-   "summary": "Junior Dynamics 365 specialist role listing Power BI, SQL and Azure; a Microsoft stack.",
-   "role_type": "Support / SQL",
-   "skills": [
-    "Power BI",
-    "SQL",
-    "Microsoft Dynamics 365 F&O",
-    "Azure",
-    "Power Automate"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "kpmg-consultant-junior-consultant---ryzyko-kredytowe-warszawa-analytics",
@@ -750,7 +728,24 @@
     "R"
    ],
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "antal-sp-z-o-o--junior-application-support-specialist-warszawa-support",
+   "title": "Junior Application Support Specialist",
+   "company": "Antal Sp. z o.o.",
+   "city": "Warszawa",
+   "mode": "hybrid",
+   "url": "https://justjoin.it/job-offer/antal-sp-z-o-o--junior-application-support-specialist-warszawa-support",
+   "summary": "Skills: SAP, Salesforce, Testing.",
+   "role_type": "Support",
+   "skills": [
+    "SAP",
+    "Salesforce",
+    "Testing"
+   ],
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "squad-technical-support-engineer-wroclaw-support",
@@ -768,23 +763,6 @@
    ],
    "firstSeen": "2026-11-17",
    "lastSeen": "2026-12-06"
-  },
-  {
-   "id": "antal-sp-z-o-o--junior-application-support-specialist-warszawa-support",
-   "title": "Junior Application Support Specialist",
-   "company": "Antal Sp. z o.o.",
-   "city": "Warszawa",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/antal-sp-z-o-o--junior-application-support-specialist-warszawa-support",
-   "summary": "Skills: SAP, Salesforce, Testing.",
-   "role_type": "Support",
-   "skills": [
-    "SAP",
-    "Salesforce",
-    "Testing"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-04"
   },
   {
    "id": "netwise-junior-data-analyst-m-k--warszawa-data",
@@ -820,28 +798,6 @@
    ],
    "firstSeen": "2026-11-17",
    "lastSeen": "2026-12-01"
-  },
-  {
-   "id": "iss-world-junior-people-data-engineer-warsaw-data-ffb1e785",
-   "title": "Junior People Data Engineer",
-   "company": "ISS World",
-   "city": "Warsaw",
-   "mode": "hybrid",
-   "url": "https://justjoin.it/job-offer/iss-world-junior-people-data-engineer-warsaw-data-ffb1e785",
-   "summary": "Microsoft Fabric, SQL, Python and Power BI. A stretch, but a Microsoft stack.",
-   "role_type": "Data engineer",
-   "skills": [
-    "Microsoft Fabric",
-    "Data Pipelines",
-    "SQL",
-    "Python",
-    "PySpark",
-    "ETL/ELT",
-    "data governance",
-    "Data Quality"
-   ],
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-30"
   }
  ]
 }
