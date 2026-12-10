@@ -1,6 +1,31 @@
 {
- "updatedAt": "2026-12-09T05:54:58.901Z",
+ "updatedAt": "2026-12-10T06:00:30.644Z",
  "items": [
+  {
+   "id": "3265721384",
+   "repo": "sveltejs/kit",
+   "title": "Markdown and content collections",
+   "url": "https://github.com/sveltejs/kit/issues/14058",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2025-07-26T14:13:50Z",
+   "updated": "2026-12-10T01:21:37Z",
+   "comments": 5
+  },
+  {
+   "id": "1344905078",
+   "repo": "sveltejs/kit",
+   "title": "`+error.svelte` needs to have a `load` function",
+   "url": "https://github.com/sveltejs/kit/issues/6106",
+   "labels": [
+    "documentation",
+    "needs-decision"
+   ],
+   "created": "2022-08-19T21:19:32Z",
+   "updated": "2026-12-09T17:10:45Z",
+   "comments": 19
+  },
   {
    "id": "5709524730",
    "repo": "metabase/metabase",
@@ -30,18 +55,6 @@
    "comments": 0
   },
   {
-   "id": "6796053877",
-   "repo": "sveltejs/kit",
-   "title": "Clarify documentation about CSR and SSR being the default in `glossary.md`",
-   "url": "https://github.com/sveltejs/kit/issues/17936",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-04T16:02:13Z",
-   "updated": "2026-12-04T16:04:54Z",
-   "comments": 0
-  },
-  {
    "id": "6740336749",
    "repo": "sveltejs/kit",
    "title": "docs: explain where to set environment variables on Cloudflare Workers",
@@ -67,18 +80,6 @@
    "created": "2021-10-16T17:14:06Z",
    "updated": "2026-11-29T19:30:23Z",
    "comments": 3
-  },
-  {
-   "id": "4647694223",
-   "repo": "sveltejs/kit",
-   "title": "query: Normalize cache key using schema to prevent stale reads from extra input properties",
-   "url": "https://github.com/sveltejs/kit/issues/16029",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-06-12T08:35:10Z",
-   "updated": "2026-11-23T23:46:23Z",
-   "comments": 1
   },
   {
    "id": "1509783085",
