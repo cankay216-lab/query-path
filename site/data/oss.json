@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:00:30.644Z",
+ "updatedAt": "2026-12-11T05:57:24.375Z",
  "items": [
   {
    "id": "3265721384",
@@ -10,8 +10,20 @@
     "documentation"
    ],
    "created": "2025-07-26T14:13:50Z",
-   "updated": "2026-12-10T01:21:37Z",
-   "comments": 5
+   "updated": "2026-12-11T03:25:39Z",
+   "comments": 8
+  },
+  {
+   "id": "6921674102",
+   "repo": "skeletonlabs/skeleton",
+   "title": "Docs: header menu and theme buttons have no accessible name",
+   "url": "https://github.com/skeletonlabs/skeleton/issues/4635",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-10T13:45:37Z",
+   "updated": "2026-12-10T13:45:37Z",
+   "comments": 0
   },
   {
    "id": "1344905078",
