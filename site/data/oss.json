@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:57:24.375Z",
+ "updatedAt": "2026-12-12T05:50:18.507Z",
  "items": [
   {
    "id": "3265721384",
@@ -24,19 +24,6 @@
    "created": "2026-12-10T13:45:37Z",
    "updated": "2026-12-10T13:45:37Z",
    "comments": 0
-  },
-  {
-   "id": "1344905078",
-   "repo": "sveltejs/kit",
-   "title": "`+error.svelte` needs to have a `load` function",
-   "url": "https://github.com/sveltejs/kit/issues/6106",
-   "labels": [
-    "documentation",
-    "needs-decision"
-   ],
-   "created": "2022-08-19T21:19:32Z",
-   "updated": "2026-12-09T17:10:45Z",
-   "comments": 19
   },
   {
    "id": "5709524730",
@@ -92,6 +79,18 @@
    "created": "2021-10-16T17:14:06Z",
    "updated": "2026-11-29T19:30:23Z",
    "comments": 3
+  },
+  {
+   "id": "4647694223",
+   "repo": "sveltejs/kit",
+   "title": "query: Normalize cache key using schema to prevent stale reads from extra input properties",
+   "url": "https://github.com/sveltejs/kit/issues/16029",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-06-12T08:35:10Z",
+   "updated": "2026-11-23T23:46:23Z",
+   "comments": 1
   },
   {
    "id": "1509783085",
