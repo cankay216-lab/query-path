@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-12T05:50:18.507Z",
+ "updatedAt": "2026-12-13T06:20:40.309Z",
  "items": [
+  {
+   "id": "6958832036",
+   "repo": "sveltejs/kit",
+   "title": "docs: 'Creating a project' should give hints to agents",
+   "url": "https://github.com/sveltejs/kit/issues/17997",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-12T02:59:15Z",
+   "updated": "2026-12-12T14:50:52Z",
+   "comments": 0
+  },
   {
    "id": "3265721384",
    "repo": "sveltejs/kit",
@@ -79,18 +91,6 @@
    "created": "2021-10-16T17:14:06Z",
    "updated": "2026-11-29T19:30:23Z",
    "comments": 3
-  },
-  {
-   "id": "4647694223",
-   "repo": "sveltejs/kit",
-   "title": "query: Normalize cache key using schema to prevent stale reads from extra input properties",
-   "url": "https://github.com/sveltejs/kit/issues/16029",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-06-12T08:35:10Z",
-   "updated": "2026-11-23T23:46:23Z",
-   "comments": 1
   },
   {
    "id": "1509783085",
