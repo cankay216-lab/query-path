@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-15T05:59:40.576Z",
+ "updatedAt": "2026-12-16T04:58:27.139Z",
  "items": [
+  {
+   "id": "7043183529",
+   "repo": "apache/superset",
+   "title": "[SIP-99C] Add a unique constraint to FavStar",
+   "url": "https://github.com/apache/superset/issues/47683",
+   "labels": [
+    "change:backend",
+    "good first issue"
+   ],
+   "created": "2026-12-16T03:45:37Z",
+   "updated": "2026-12-16T04:36:10Z",
+   "comments": 1
+  },
+  {
+   "id": "7043186829",
+   "repo": "apache/superset",
+   "title": "[SIP-99C] Drop the report schedule name/type uniqueness pre-check and catch IntegrityError instead",
+   "url": "https://github.com/apache/superset/issues/47686",
+   "labels": [
+    "change:backend",
+    "good first issue"
+   ],
+   "created": "2026-12-16T03:45:53Z",
+   "updated": "2026-12-16T03:45:53Z",
+   "comments": 0
+  },
+  {
+   "id": "7043182277",
+   "repo": "apache/superset",
+   "title": "[SIP-99C] Update the backend developer docs to match the re-scoped validation rules",
+   "url": "https://github.com/apache/superset/issues/47682",
+   "labels": [
+    "good first issue",
+    "doc:developer"
+   ],
+   "created": "2026-12-16T03:45:32Z",
+   "updated": "2026-12-16T03:45:32Z",
+   "comments": 0
+  },
+  {
+   "id": "6958832036",
+   "repo": "sveltejs/kit",
+   "title": "docs: 'Creating a project' should give hints to agents",
+   "url": "https://github.com/sveltejs/kit/issues/17997",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-12T02:59:15Z",
+   "updated": "2026-12-15T13:36:57Z",
+   "comments": 2
+  },
   {
    "id": "3265721384",
    "repo": "sveltejs/kit",
@@ -24,18 +75,6 @@
    "created": "2026-12-01T05:40:54Z",
    "updated": "2026-12-13T17:02:16Z",
    "comments": 0
-  },
-  {
-   "id": "6958832036",
-   "repo": "sveltejs/kit",
-   "title": "docs: 'Creating a project' should give hints to agents",
-   "url": "https://github.com/sveltejs/kit/issues/17997",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-12T02:59:15Z",
-   "updated": "2026-12-13T07:08:13Z",
-   "comments": 1
   },
   {
    "id": "6921674102",
