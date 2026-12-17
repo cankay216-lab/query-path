@@ -1,17 +1,18 @@
 {
- "updatedAt": "2026-12-16T04:58:27.139Z",
+ "updatedAt": "2026-12-17T04:59:56.561Z",
  "items": [
   {
-   "id": "7043183529",
+   "id": "7043182277",
    "repo": "apache/superset",
-   "title": "[SIP-99C] Add a unique constraint to FavStar",
-   "url": "https://github.com/apache/superset/issues/47683",
+   "title": "[SIP-99C] Update the backend developer docs to match the re-scoped validation rules",
+   "url": "https://github.com/apache/superset/issues/47682",
    "labels": [
-    "change:backend",
-    "good first issue"
+    "good first issue",
+    "doc:developer",
+    "preset-io"
    ],
-   "created": "2026-12-16T03:45:37Z",
-   "updated": "2026-12-16T04:36:10Z",
+   "created": "2026-12-16T03:45:32Z",
+   "updated": "2026-12-16T19:26:04Z",
    "comments": 1
   },
   {
@@ -21,24 +22,26 @@
    "url": "https://github.com/apache/superset/issues/47686",
    "labels": [
     "change:backend",
-    "good first issue"
+    "good first issue",
+    "preset-io"
    ],
    "created": "2026-12-16T03:45:53Z",
-   "updated": "2026-12-16T03:45:53Z",
-   "comments": 0
+   "updated": "2026-12-16T19:09:03Z",
+   "comments": 1
   },
   {
-   "id": "7043182277",
+   "id": "7043184636",
    "repo": "apache/superset",
-   "title": "[SIP-99C] Update the backend developer docs to match the re-scoped validation rules",
-   "url": "https://github.com/apache/superset/issues/47682",
+   "title": "[SIP-99C] Drop the database name uniqueness pre-check and catch IntegrityError instead",
+   "url": "https://github.com/apache/superset/issues/47684",
    "labels": [
+    "change:backend",
     "good first issue",
-    "doc:developer"
+    "preset-io"
    ],
-   "created": "2026-12-16T03:45:32Z",
-   "updated": "2026-12-16T03:45:32Z",
-   "comments": 0
+   "created": "2026-12-16T03:45:43Z",
+   "updated": "2026-12-16T16:58:38Z",
+   "comments": 1
   },
   {
    "id": "6958832036",
