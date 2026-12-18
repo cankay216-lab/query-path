@@ -1,19 +1,17 @@
 {
- "updatedAt": "2026-12-17T04:59:56.561Z",
+ "updatedAt": "2026-12-18T05:00:48.599Z",
  "items": [
   {
-   "id": "7043182277",
-   "repo": "apache/superset",
-   "title": "[SIP-99C] Update the backend developer docs to match the re-scoped validation rules",
-   "url": "https://github.com/apache/superset/issues/47682",
+   "id": "6713428439",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
    "labels": [
-    "good first issue",
-    "doc:developer",
-    "preset-io"
+    "documentation"
    ],
-   "created": "2026-12-16T03:45:32Z",
-   "updated": "2026-12-16T19:26:04Z",
-   "comments": 1
+   "created": "2026-12-01T05:40:54Z",
+   "updated": "2026-12-17T17:09:21Z",
+   "comments": 0
   },
   {
    "id": "7043186829",
@@ -44,6 +42,20 @@
    "comments": 1
   },
   {
+   "id": "7043185777",
+   "repo": "apache/superset",
+   "title": "[SIP-99C] Drop the RLS rule name uniqueness pre-check",
+   "url": "https://github.com/apache/superset/issues/47685",
+   "labels": [
+    "change:backend",
+    "good first issue",
+    "preset-io"
+   ],
+   "created": "2026-12-16T03:45:48Z",
+   "updated": "2026-12-16T14:09:16Z",
+   "comments": 1
+  },
+  {
    "id": "6958832036",
    "repo": "sveltejs/kit",
    "title": "docs: 'Creating a project' should give hints to agents",
@@ -66,18 +78,6 @@
    "created": "2025-07-26T14:13:50Z",
    "updated": "2026-12-14T18:41:50Z",
    "comments": 9
-  },
-  {
-   "id": "6713428439",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-01T05:40:54Z",
-   "updated": "2026-12-13T17:02:16Z",
-   "comments": 0
   },
   {
    "id": "6921674102",
