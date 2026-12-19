@@ -1,18 +1,6 @@
 {
- "updatedAt": "2026-12-18T05:00:48.599Z",
+ "updatedAt": "2026-12-19T10:07:03.829Z",
  "items": [
-  {
-   "id": "6713428439",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-01T05:40:54Z",
-   "updated": "2026-12-17T17:09:21Z",
-   "comments": 0
-  },
   {
    "id": "7043186829",
    "repo": "apache/superset",
@@ -24,22 +12,32 @@
     "preset-io"
    ],
    "created": "2026-12-16T03:45:53Z",
-   "updated": "2026-12-16T19:09:03Z",
+   "updated": "2026-12-19T03:29:23Z",
    "comments": 1
   },
   {
-   "id": "7043184636",
-   "repo": "apache/superset",
-   "title": "[SIP-99C] Drop the database name uniqueness pre-check and catch IntegrityError instead",
-   "url": "https://github.com/apache/superset/issues/47684",
+   "id": "3864927049",
+   "repo": "sveltejs/kit",
+   "title": "Load function failure behaviour",
+   "url": "https://github.com/sveltejs/kit/issues/15219",
    "labels": [
-    "change:backend",
-    "good first issue",
-    "preset-io"
+    "documentation"
    ],
-   "created": "2026-12-16T03:45:43Z",
-   "updated": "2026-12-16T16:58:38Z",
+   "created": "2026-01-28T11:21:21Z",
+   "updated": "2026-12-18T13:59:30Z",
    "comments": 1
+  },
+  {
+   "id": "6713428439",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-01T05:40:54Z",
+   "updated": "2026-12-17T17:09:21Z",
+   "comments": 0
   },
   {
    "id": "7043185777",
@@ -66,18 +64,6 @@
    "created": "2026-12-12T02:59:15Z",
    "updated": "2026-12-15T13:36:57Z",
    "comments": 2
-  },
-  {
-   "id": "3265721384",
-   "repo": "sveltejs/kit",
-   "title": "Markdown and content collections",
-   "url": "https://github.com/sveltejs/kit/issues/14058",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2025-07-26T14:13:50Z",
-   "updated": "2026-12-14T18:41:50Z",
-   "comments": 9
   },
   {
    "id": "6921674102",
