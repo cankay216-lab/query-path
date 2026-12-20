@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-19T10:07:03.829Z",
+ "updatedAt": "2026-12-20T10:12:59.004Z",
  "items": [
-  {
-   "id": "7043186829",
-   "repo": "apache/superset",
-   "title": "[SIP-99C] Drop the report schedule name/type uniqueness pre-check and catch IntegrityError instead",
-   "url": "https://github.com/apache/superset/issues/47686",
-   "labels": [
-    "change:backend",
-    "good first issue",
-    "preset-io"
-   ],
-   "created": "2026-12-16T03:45:53Z",
-   "updated": "2026-12-19T03:29:23Z",
-   "comments": 1
-  },
   {
    "id": "3864927049",
    "repo": "sveltejs/kit",
