@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-21T11:55:30.206Z",
+ "updatedAt": "2026-12-22T11:43:00.640Z",
  "items": [
+  {
+   "id": "6713428439",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-01T05:40:54Z",
+   "updated": "2026-12-21T20:42:28Z",
+   "comments": 1
+  },
   {
    "id": "3864927049",
    "repo": "sveltejs/kit",
@@ -12,18 +24,6 @@
    "created": "2026-01-28T11:21:21Z",
    "updated": "2026-12-18T13:59:30Z",
    "comments": 1
-  },
-  {
-   "id": "6713428439",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "What is an RF04 keyword?  Settle on a single coherent definition.",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/9383",
-   "labels": [
-    "documentation"
-   ],
-   "created": "2026-12-01T05:40:54Z",
-   "updated": "2026-12-17T17:09:21Z",
-   "comments": 0
   },
   {
    "id": "7043185777",
