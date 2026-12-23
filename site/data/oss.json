@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-22T11:43:00.640Z",
+ "updatedAt": "2026-12-23T11:33:59.101Z",
  "items": [
+  {
+   "id": "7043185777",
+   "repo": "apache/superset",
+   "title": "[SIP-99C] Drop the RLS rule name uniqueness pre-check",
+   "url": "https://github.com/apache/superset/issues/47685",
+   "labels": [
+    "change:backend",
+    "good first issue",
+    "preset-io"
+   ],
+   "created": "2026-12-16T03:45:48Z",
+   "updated": "2026-12-23T02:59:22Z",
+   "comments": 3
+  },
   {
    "id": "6713428439",
    "repo": "sqlfluff/sqlfluff",
@@ -23,20 +37,6 @@
    ],
    "created": "2026-01-28T11:21:21Z",
    "updated": "2026-12-18T13:59:30Z",
-   "comments": 1
-  },
-  {
-   "id": "7043185777",
-   "repo": "apache/superset",
-   "title": "[SIP-99C] Drop the RLS rule name uniqueness pre-check",
-   "url": "https://github.com/apache/superset/issues/47685",
-   "labels": [
-    "change:backend",
-    "good first issue",
-    "preset-io"
-   ],
-   "created": "2026-12-16T03:45:48Z",
-   "updated": "2026-12-16T14:09:16Z",
    "comments": 1
   },
   {
