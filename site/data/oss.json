@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-28T13:15:36.533Z",
+ "updatedAt": "2026-12-29T12:40:53.136Z",
  "items": [
+  {
+   "id": "7334770776",
+   "repo": "sqlfluff/sqlfluff",
+   "title": "Add a general contributor's landing page like the one found on the old doc site",
+   "url": "https://github.com/sqlfluff/sqlfluff/issues/9784",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2026-12-28T14:40:33Z",
+   "updated": "2026-12-28T14:42:20Z",
+   "comments": 1
+  },
   {
    "id": "2873229901",
    "repo": "sveltejs/kit",
@@ -88,20 +100,6 @@
    ],
    "created": "2026-10-05T09:22:29Z",
    "updated": "2026-12-07T20:55:30Z",
-   "comments": 3
-  },
-  {
-   "id": "1028100085",
-   "repo": "sqlfluff/sqlfluff",
-   "title": "Add support for BTEQ commands in Teradata parsing",
-   "url": "https://github.com/sqlfluff/sqlfluff/issues/1673",
-   "labels": [
-    "bug",
-    "good first issue",
-    "teradata"
-   ],
-   "created": "2021-10-16T17:14:06Z",
-   "updated": "2026-11-29T19:30:23Z",
    "comments": 3
   },
   {
