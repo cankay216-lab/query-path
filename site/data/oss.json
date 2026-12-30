@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-29T12:40:53.136Z",
+ "updatedAt": "2026-12-30T11:57:25.623Z",
  "items": [
+  {
+   "id": "5976750038",
+   "repo": "metabase/metabase",
+   "title": "Slack channel list dropdown is horizontally scrollable",
+   "url": "https://github.com/metabase/metabase/issues/85210",
+   "labels": [
+    "Type:Bug",
+    "Priority:P3",
+    ".Frontend",
+    ".Needs Triage",
+    "good first issue"
+   ],
+   "created": "2026-10-22T09:31:05Z",
+   "updated": "2026-12-29T18:30:59Z",
+   "comments": 1
+  },
   {
    "id": "7334770776",
    "repo": "sqlfluff/sqlfluff",
@@ -85,22 +101,6 @@
    "created": "2026-12-10T13:45:37Z",
    "updated": "2026-12-10T13:45:37Z",
    "comments": 0
-  },
-  {
-   "id": "5709524730",
-   "repo": "metabase/metabase",
-   "title": "Redundant scrollbar shows when scrolling a container that contains tooltips",
-   "url": "https://github.com/metabase/metabase/issues/83643",
-   "labels": [
-    "Type:Bug",
-    "Priority:P3",
-    ".Frontend",
-    ".Needs Triage",
-    "good first issue"
-   ],
-   "created": "2026-10-05T09:22:29Z",
-   "updated": "2026-12-07T20:55:30Z",
-   "comments": 3
   },
   {
    "id": "1509783085",
