@@ -1,6 +1,18 @@
 {
- "updatedAt": "2027-01-01T12:54:13.765Z",
+ "updatedAt": "2027-01-02T11:33:55.162Z",
  "items": [
+  {
+   "id": "3385261074",
+   "repo": "sveltejs/kit",
+   "title": "Mention background workers in documentation",
+   "url": "https://github.com/sveltejs/kit/issues/14375",
+   "labels": [
+    "documentation"
+   ],
+   "created": "2025-09-04T20:00:59Z",
+   "updated": "2027-01-01T18:25:59Z",
+   "comments": 1
+  },
   {
    "id": "1440435098",
    "repo": "sqlfluff/sqlfluff",
@@ -40,19 +52,6 @@
    "created": "2026-12-28T14:40:33Z",
    "updated": "2026-12-28T14:42:20Z",
    "comments": 1
-  },
-  {
-   "id": "2873229901",
-   "repo": "sveltejs/kit",
-   "title": "Document how to cache `@sveltejs/enhanced-img` in GitHub Pages",
-   "url": "https://github.com/sveltejs/kit/issues/13494",
-   "labels": [
-    "documentation",
-    "pkg:enhanced-img"
-   ],
-   "created": "2025-02-23T14:25:31Z",
-   "updated": "2026-12-27T00:43:24Z",
-   "comments": 3
   },
   {
    "id": "1747863499",
